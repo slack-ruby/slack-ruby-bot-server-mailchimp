@@ -2,6 +2,7 @@
 
 #### 0.3.1 (Next)
 
+* [#6](https://github.com/slack-ruby/slack-ruby-bot-server-mailchimp/pull/6): Fix CI, test with Ruby 4.1, Mongoid 7.6 to 9.1 and ActiveRecord 7.2 and 8.1 - [@dblock](https://github.com/dblock).
 * Your contribution here.
 
 #### 0.3.0 (2023/07/26)

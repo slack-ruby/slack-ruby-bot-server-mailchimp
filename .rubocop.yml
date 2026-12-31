@@ -1,7 +1,14 @@
+AllCops:
+  NewCops: disable
+  SuggestExtensions: false
+
+Gemspec/RequiredRubyVersion:
+  Enabled: false
+
 Metrics:
   Enabled: false
 
-Metrics/LineLength:
+Layout/LineLength:
   Max: 500
   Enabled: false
 
